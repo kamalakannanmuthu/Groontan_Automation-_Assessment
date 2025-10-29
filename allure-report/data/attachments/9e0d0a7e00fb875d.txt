@@ -1,0 +1,19 @@
+QR Image found at: D:\Grootan_Automation_Assessment\Grootan_Automation_Assessment\tests\assets\qr.png
+Decoded QR Result: email : test@grootan.com
+pwd : Admin@123
+Parsed credentials: { email: 'test@grootan.com', pwd: 'Admin@123' }
+API response saved: 2025-10-29T05-30-30-785Z_create-user.json
+Created new test user
+Screenshot saved: 2025-10-29T05-30-30-795Z_pre-login.png
+API response saved: 2025-10-29T05-30-31-268Z_login-attempt-qr.json
+API response saved: 2025-10-29T05-30-31-572Z_reset-password.json
+API response saved: 2025-10-29T05-30-31-881Z_verify-login.json
+Saved new password for test@grootan.com to D:\Grootan_Automation_Assessment\Grootan_Automation_Assessment\tests\.saved-passwords.json
+API response saved: 2025-10-29T05-30-32-186Z_add-contact.json
+Contact created via API: 6901a677a9f1280015965112
+Password update verified successfully
+Screenshot saved: 2025-10-29T05-30-34-043Z_login-page.png
+Screenshot saved: 2025-10-29T05-30-36-222Z_dashboard.png
+UI login validated - dashboard element found
+Screenshot saved to evidence/contact-table-validation.png
+UI table validation complete - contact found with correct details

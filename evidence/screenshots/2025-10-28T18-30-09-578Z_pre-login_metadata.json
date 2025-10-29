@@ -1,0 +1,12 @@
+{
+  "timestamp": "2025-10-28T18:30:09.578Z",
+  "stepName": "pre-login",
+  "url": "about:blank",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "title": "",
+  "description": "Application state before login attempt",
+  "testId": "d9b0c21061ca8efc5036-5deed13deef9b6ecf3c2"
+}

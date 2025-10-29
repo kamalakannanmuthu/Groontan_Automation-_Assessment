@@ -1,0 +1,13 @@
+{
+  "timestamp": "2025-10-28T19:28:08.923Z",
+  "stepName": "dashboard",
+  "url": "https://thinking-tester-contact-list.herokuapp.com/contactList",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "title": "My Contacts",
+  "description": "Dashboard after successful login",
+  "testId": "d9b0c21061ca8efc5036-5deed13deef9b6ecf3c2",
+  "highlightSelector": "text=Add Contact"
+}

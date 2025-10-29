@@ -1,0 +1,1 @@
+[{"name":"Smoke Tests","messageRegex":".*@smoke.*"},{"name":"Critical Tests","messageRegex":".*@critical.*"},{"name":"Regression Tests","messageRegex":".*@regression.*"},{"name":"Negative Tests","messageRegex":".*@negative.*"}]

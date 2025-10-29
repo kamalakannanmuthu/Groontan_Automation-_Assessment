@@ -1,0 +1,13 @@
+{
+  "timestamp": "2025-10-28T18:18:25.935Z",
+  "stepName": "invalid-login-error",
+  "url": "https://thinking-tester-contact-list.herokuapp.com/",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "title": "Contact List App",
+  "description": "Login error message for invalid credentials",
+  "testId": "d9b0c21061ca8efc5036-66cc96c57082dce0e71b",
+  "highlightSelector": "#error"
+}

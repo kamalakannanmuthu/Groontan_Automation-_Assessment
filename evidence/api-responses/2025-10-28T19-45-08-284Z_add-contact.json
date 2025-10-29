@@ -1,0 +1,39 @@
+{
+  "timestamp": "2025-10-28T19:45:08.284Z",
+  "stepName": "add-contact",
+  "url": "https://thinking-tester-contact-list.herokuapp.com/contacts",
+  "status": 201,
+  "statusText": "Created",
+  "headers": {
+    "content-length": "327",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Tue, 28 Oct 2025 19:46:27 GMT",
+    "etag": "W/\"147-D90KL3DL/MyA9A05rJ4UJ3WAG54\"",
+    "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+    "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=Y%2FVHkBdlQfkEfhV0NOmdk3h3RSl5uC%2BLrj5GIxQ40qk%3D\\u0026sid=af571f24-03ee-46d1-9f90-ab9030c2c74c\\u0026ts=1761680787\"}],\"max_age\":3600}",
+    "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=Y%2FVHkBdlQfkEfhV0NOmdk3h3RSl5uC%2BLrj5GIxQ40qk%3D&sid=af571f24-03ee-46d1-9f90-ab9030c2c74c&ts=1761680787\"",
+    "server": "Heroku",
+    "via": "1.1 heroku-router",
+    "x-powered-by": "Express"
+  },
+  "metadata": {
+    "duration": 440
+  },
+  "responseTimeMs": 440,
+  "data": {
+    "_id": "69011d9342650a00157b1e48",
+    "firstName": "Auto",
+    "lastName": "Tester",
+    "birthdate": "1990-01-01",
+    "email": "contact+1761680707844@example.com",
+    "phone": "8005550000",
+    "street1": "123 Test St",
+    "street2": "Suite 1",
+    "city": "Testville",
+    "stateProvince": "TS",
+    "postalCode": "00000",
+    "country": "USA",
+    "owner": "69011d9142650a00157b1e44",
+    "__v": 0
+  }
+}

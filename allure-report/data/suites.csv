@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","877","should validate required fields when creating contact","chromium","Wed Oct 29 11:00:56 IST 2025","passed","Wed Oct 29 11:00:56 IST 2025","Negative Scenarios @regression","","",""
+"","624","should reject invalid authentication token","chromium","Wed Oct 29 11:00:55 IST 2025","passed","Wed Oct 29 11:00:56 IST 2025","Negative Scenarios @regression","","",""
+"","23263","QR Code Extraction and Decode @smoke @critical","chromium","Wed Oct 29 11:00:28 IST 2025","passed","Wed Oct 29 11:00:51 IST 2025","QR Code Tests","","",""
+"","2861","should handle invalid login credentials @negative","chromium","Wed Oct 29 11:00:52 IST 2025","passed","Wed Oct 29 11:00:55 IST 2025","Negative Scenarios @regression","","",""
+"","255","should handle non-existent QR code image","chromium","Wed Oct 29 11:00:55 IST 2025","passed","Wed Oct 29 11:00:55 IST 2025","Negative Scenarios @regression","","",""

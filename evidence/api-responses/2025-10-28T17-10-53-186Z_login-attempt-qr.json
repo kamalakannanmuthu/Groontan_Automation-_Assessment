@@ -1,0 +1,10 @@
+{
+  "user": {
+    "_id": "6900f91ce2fa1800152d6b2d",
+    "firstName": "Test",
+    "lastName": "User",
+    "email": "test@grootan.com",
+    "__v": 2
+  },
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OTAwZjkxY2UyZmExODAwMTUyZDZiMmQiLCJpYXQiOjE3NjE2NzE0NTJ9.4ahF2sz0UhWUhADPj7kDN55yBoneHnicsa-u22V4Juw"
+}

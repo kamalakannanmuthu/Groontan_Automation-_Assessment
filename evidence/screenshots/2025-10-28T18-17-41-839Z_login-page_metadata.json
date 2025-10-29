@@ -1,0 +1,12 @@
+{
+  "timestamp": "2025-10-28T18:17:41.840Z",
+  "stepName": "login-page",
+  "url": "https://thinking-tester-contact-list.herokuapp.com/",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "title": "Contact List App",
+  "description": "Login page before credentials input",
+  "testId": "d9b0c21061ca8efc5036-5deed13deef9b6ecf3c2"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "groontan_automation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "node scripts/allure-report.js",
+    "test:allure": "node scripts/allure-report.cjs",
+    "allure:clean": "rimraf allure-results allure-report",
+    "allure:generate": "allure generate allure-results --clean",
+    "allure:open": "allure open allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.9.1",
+    "allure-commandline": "^2.34.1",
+    "allure-playwright": "^3.4.1"
+  },
+  "dependencies": {
+    "canvas": "^3.2.0",
+    "dayjs": "^1.11.18",
+    "jimp": "^1.6.0",
+    "jsqr": "^1.4.0",
+    "qrcode-reader": "^1.0.4"
+  }
+}

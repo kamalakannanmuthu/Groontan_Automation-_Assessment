@@ -1,0 +1,12 @@
+{
+  "timestamp": "2025-10-28T19:00:06.444Z",
+  "stepName": "pre-invalid-login",
+  "url": "https://thinking-tester-contact-list.herokuapp.com/",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "title": "Contact List App",
+  "description": "Login page before invalid credentials attempt",
+  "testId": "d9b0c21061ca8efc5036-5bb766a82ea4b27eca6e"
+}

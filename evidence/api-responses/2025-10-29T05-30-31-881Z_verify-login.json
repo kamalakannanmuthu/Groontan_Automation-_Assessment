@@ -1,0 +1,32 @@
+{
+  "timestamp": "2025-10-29T05:30:31.881Z",
+  "stepName": "verify-login",
+  "url": "https://thinking-tester-contact-list.herokuapp.com/users/login",
+  "status": 200,
+  "statusText": "OK",
+  "headers": {
+    "content-length": "275",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Wed, 29 Oct 2025 05:30:31 GMT",
+    "etag": "W/\"113-lJt8rbRFefLAWhC5ZO2Gk95GS5w\"",
+    "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+    "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=kPj426urZUNbkRRvQJpBzxIS3Qf78X3Egu7RxDB37mM%3D\\u0026sid=af571f24-03ee-46d1-9f90-ab9030c2c74c\\u0026ts=1761715831\"}],\"max_age\":3600}",
+    "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=kPj426urZUNbkRRvQJpBzxIS3Qf78X3Egu7RxDB37mM%3D&sid=af571f24-03ee-46d1-9f90-ab9030c2c74c&ts=1761715831\"",
+    "server": "Heroku",
+    "set-cookie": "token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OTAxYTY3NmE5ZjEyODAwMTU5NjUxMGYiLCJpYXQiOjE3NjE3MTU4MzF9.YYQ3Ef9M-CeSpBmQNrUIjip-i2Xx4e9euOzKIIV5KTE; Max-Age=36000; Path=/; Expires=Wed, 29 Oct 2025 15:30:31 GMT",
+    "via": "1.1 heroku-router",
+    "x-powered-by": "Express"
+  },
+  "metadata": {},
+  "responseTimeMs": null,
+  "data": {
+    "user": {
+      "_id": "6901a676a9f128001596510f",
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "test@grootan.com",
+      "__v": 3
+    },
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OTAxYTY3NmE5ZjEyODAwMTU5NjUxMGYiLCJpYXQiOjE3NjE3MTU4MzF9.YYQ3Ef9M-CeSpBmQNrUIjip-i2Xx4e9euOzKIIV5KTE"
+  }
+}
